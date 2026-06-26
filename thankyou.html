@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Agradecimentos | DLL - financial solutions partner</title>
+
+    <!-- SEO e Metatags -->
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://dllgroupcadastro.com" />
+    <meta
+      name="description"
+      content="DLL - Parceiro de Soluções Financeiras é um fornecedor global de soluções de leasing, negócios e crédito do consumidor, incluindo Vendor Finance e factoring."
+    />
+    <meta
+      name="keywords"
+      content="Banco de fábrica, financiamentos, agricultura, construção, tecnologia, saúde, escritório, imagem, tecnologia limpa"
+    />
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="DLL - Official Website" />
+    <meta
+      property="og:description"
+      content="Grow your business by partnering with DLL, the world’s leading vendor finance partner serving equipment and technology manufacturers, distributors and dealers in more than 30 countries."
+    />
+    <meta
+      property="og:image"
+      content="https://www.dllgroup.com/br/pt-br/-/media/Project/Dll/Brazil/Images/Home/DLLhomepagebackgroundhands1240x600d.png"
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://www.dllgroupcastro.com" />
+
+    <!-- Twitter -->
+    <meta property="twitter:site" content="@DLLGroup" />
+    <meta property="twitter:url" content="https://www.dllgroupcastro.com" />
+    <meta
+      property="twitter:image"
+      content="https://www.dllgroup.com/br/pt-br/-/media/Project/Dll/Global/DLLhomepagebackgroundhands1240x600d.png"
+    />
+
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      rel="shortcut icon"
+      href="./assets/icons/icon.png"
+      type="image/x-icon"
+    />
+  </head>
+  <body>
+    <header>
+      <div class="logo">
+        <img src="./assets/icons/logo.png" alt="LogoMarca de DLL Finance" />
+      </div>
+      <!-- Botão Hamburger -->
+      <button class="menu-toggle" aria-label="Abrir menu">☰</button>
+      <nav>
+        <a href="https://www.dllgroup.com/br/pt-br/mercados" target="_blank"
+          >Mercados</a
+        >
+        <a
+          href="https://www.dllgroup.com/br/pt-br/solu%C3%A7%C3%B5es"
+          target="_blank"
+          >Soluções</a
+        >
+        <a href="https://www.dllgroup.com/br/pt-br/careers" target="_blank"
+          >Carreiras</a
+        >
+        <a href="https://www.dllgroup.com/br/pt-br/quem-somos" target="_blank"
+          >Quem Somos</a
+        >
+        <a href="https://wa.me/553135658664" target="_blank" id="contato"
+          >Fale conosco</a
+        >
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-text" style="color: #fff">
+          <h1>A DLL Group agradece o seu contato</h1>
+          <p>Em breve nossa equipe entrará em contato com você.</p>
+          <p>
+            Você será redirecionado em
+            <span class="timer" id="countdown">3</span> segundos...
+          </p>
+          <a
+            href="https://www.dllgroup.com/br/pt-br"
+            class="cta"
+            style="
+              display: flex;
+              margin: 20px auto;
+              justify-content: center;
+              max-width: 250px;
+              background: #007bff;
+              color: #fff;
+              padding: 10px;
+              border-radius: 6px;
+              text-decoration: none;
+            "
+            >Voltar agora</a
+          >
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="footer-socialmedia">
+        <a href="https://www.facebook.com/dllgroup" target="_blank"
+          ><img src="./assets/icons/Facebook.png" alt="Icone de facebook"
+        /></a>
+        <a href="https://x.com/DLLgroup" target="_blank"
+          ><img src="./assets/icons/Twitter.png" alt="Ícone de Twitter"
+        /></a>
+        <a href="https://www.linkedin.com/company/dllgroup" target="_blank"
+          ><img src="./assets/icons/LinkedIn.png" alt="Ícone de LinkedIn"
+        /></a>
+      </div>
+      <div class="footer-ends">
+        <a href="https://www.dllgroup.com/br/pt-br/copyright" target="_blank"
+          >© 2014 – 2025 DLL®</a
+        >
+        <a href="https://www.dllgroup.com/br/pt-br/disclaimer" target="_blank"
+          >Renúncia</a
+        >
+        <a
+          href="https://www.dllgroup.com/br/pt-br/privacy-statement"
+          target="_blank"
+          >Declaração de privacidade</a
+        >
+        <a
+          href="https://www.dllgroup.com/br/pt-br/cookie-statement"
+          target="_blank"
+          >Declaração de Cookies</a
+        >
+      </div>
+    </footer>
+
+    <script>
+      let seconds = 3;
+      const countdown = document.getElementById("countdown");
+
+      const redirectUrl = "https://wa.me/553135658664";
+
+      const timer = setInterval(() => {
+        seconds--;
+        countdown.textContent = seconds;
+
+        if (seconds <= 0) {
+          clearInterval(timer);
+          window.location.href = redirectUrl;
+        }
+      }, 1000);
+    </script>
+  </body>
+</html>
